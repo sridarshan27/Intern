@@ -1,0 +1,7 @@
+streamlit
+openai
+pinecone
+pypdf
+python-docx
+python-dotenv
+tiktoken
